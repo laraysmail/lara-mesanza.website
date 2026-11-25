@@ -780,7 +780,7 @@
   {
     "id": "capota-de-lluvia-del-carrito-deryan",
     "type": "afiliado",
-    "source": "Deryan",
+    "source": "Amazon",
     "name": "Capota de lluvia del carrito (Deryan)",
     "price": "19,00 €",
     "espacios": [
@@ -792,7 +792,7 @@
     "categories": [
       "viaje"
     ],
-    "url": "https://es.deryan.com/products/rolo-regenhoes",
+    "url": "https://link.amazon/B0gptxuqP",
     "image": "https://www.deryan.com/cdn/shop/files/ROLO-Rain-1-Web.jpg?v=1777554614&width=2048",
     "destacado": false,
     "top": false,
@@ -824,7 +824,7 @@
   {
     "id": "carrito-de-bebe-ligero-deryan-luxe-easy-verde",
     "type": "afiliado",
-    "source": "Deryan",
+    "source": "Amazon",
     "name": "Carrito de bebé ligero Deryan Luxe Easy (verde)",
     "price": "89,00 €",
     "espacios": [
@@ -836,7 +836,7 @@
     "categories": [
       "viaje"
     ],
-    "url": "https://en.deryan.com/products/luxe-easy-lichtgewicht-buggy-green",
+    "url": "https://link.amazon/B0dVlXtCQ",
     "image": "https://www.deryan.com/cdn/shop/files/Easygreen-2.jpg?v=1777625160&width=2048",
     "destacado": false,
     "top": false,
