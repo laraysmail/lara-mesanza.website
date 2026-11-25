@@ -839,7 +839,7 @@
     "url": "https://link.amazon/B0dVlXtCQ",
     "image": "https://www.deryan.com/cdn/shop/files/Easygreen-2.jpg?v=1777625160&width=2048",
     "destacado": false,
-    "top": false,
+    "top": true,
     "etiqueta": null,
     "added": "2026-11-13"
   },
