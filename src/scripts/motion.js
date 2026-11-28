@@ -1,8 +1,10 @@
 const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+// threshold 0 + bottom margin (not a ratio): very tall blocks on phones (e.g. the whole discounts
+// list) can never reach a 12% visible ratio and stayed invisible forever.
 const io = new IntersectionObserver((entries) => {
   entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('is-visible'); });
-}, { threshold: 0.12 });
+}, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
 
 document.querySelectorAll('.reveal, .trust-item, .slide-in').forEach((el) => io.observe(el));
 
