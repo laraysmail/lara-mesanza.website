@@ -62,4 +62,10 @@ offers.sort((a, b) => a.until.localeCompare(b.until) || a.name.localeCompare(b.n
 const before = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '[]';
 const after = JSON.stringify(offers, null, 2) + '\n';
 fs.writeFileSync(OUT, after);
-console.log(JSON.stringify({ today, total: offers.length, changed: before !== after, offers: offers.map((o) => `${o.name} → ${o.until}`), skipped }, null, 2));
+// "added" = offers that are new or changed (title, code, date or link) vs. the previous file.
+// Offers that only expired are not counted: the page already hides them by itself, so they
+// don't justify a new deploy.
+const key = (o) => [o.id, o.title, o.code, o.until, o.url].join('|');
+const prevKeys = new Set(JSON.parse(before).map(key));
+const added = offers.filter((o) => !prevKeys.has(key(o))).map((o) => `${o.name} → ${o.until}`);
+console.log(JSON.stringify({ today, total: offers.length, changed: before !== after, added, offers: offers.map((o) => `${o.name} → ${o.until}`), skipped }, null, 2));
