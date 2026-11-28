@@ -4,7 +4,7 @@
 // Usage: node scripts/notion-to-offers.mjs <rows.json>
 //
 // Input = JSON from the Notion MCP SQL query (object with "results" or a bare array) with columns:
-//   url, Company, "Affiliate link", "Discount code", "Show on website",
+//   url, Company, "Link oferta", "Affiliate link", "Discount code", "Show on website",
 //   "Oferta especial", "Código oferta", "date:Oferta hasta:start"
 //
 // Only rows with "Oferta especial" filled, "Oferta hasta" set and not yet past (Madrid time) are kept.
@@ -44,7 +44,7 @@ for (const r of rows) {
   if (!until) { skipped.push({ company: r.Company, reason: 'sin fecha "Oferta hasta"' }); continue; }
   if (until < today) { skipped.push({ company: r.Company, reason: 'caducada' }); continue; }
   const d = findDiscount(r.Company);
-  const url = r['Affiliate link'] || d?.url;
+  const url = r['Link oferta'] || r['Affiliate link'] || d?.url;
   if (!url) { skipped.push({ company: r.Company, reason: 'sin link' }); continue; }
   offers.push({
     id: d?.id ?? norm(r.Company),
