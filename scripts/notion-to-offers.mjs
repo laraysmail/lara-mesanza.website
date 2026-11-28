@@ -5,7 +5,7 @@
 //
 // Input = JSON from the Notion MCP SQL query (object with "results" or a bare array) with columns:
 //   url, Company, "Link oferta", "Affiliate link", "Discount code", "Show on website",
-//   "Oferta especial", "Código oferta", "date:Oferta hasta:start"
+//   "Oferta especial", "Código oferta", "date:Oferta hasta:start", "Oferta arriba" (ticked = shown first)
 //
 // Only rows with "Oferta especial" filled, "Oferta hasta" set and not yet past (Madrid time) are kept.
 // Logo, category and link come from src/data/discounts.json when the brand is there.
@@ -54,10 +54,11 @@ for (const r of rows) {
     url,
     until,
     logo: d?.logo ?? null,
+    pinned: r['Oferta arriba'] === '__YES__',
     notion: r.url,
   });
 }
-offers.sort((a, b) => a.until.localeCompare(b.until) || a.name.localeCompare(b.name));
+offers.sort((a, b) => (b.pinned - a.pinned) || a.until.localeCompare(b.until) || a.name.localeCompare(b.name));
 
 const before = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '[]';
 const after = JSON.stringify(offers, null, 2) + '\n';

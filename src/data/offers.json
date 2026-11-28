@@ -1,5 +1,16 @@
 [
   {
+    "id": "iati",
+    "name": "Iati Seguros",
+    "title": "Black Friday: 15% en seguros de viaje y 10% en seguro camper",
+    "code": null,
+    "url": "https://www.iatiseguros.com?r=06304123368755&utm_source=colaboradores&utm_medium=referral",
+    "until": "2026-11-29",
+    "logo": "/logos/iati-logo.png",
+    "pinned": true,
+    "notion": "https://app.notion.com/3d14b08f0d8e816b9b60ee2821c2d3a1"
+  },
+  {
     "id": "nordkapp",
     "name": "NordKapp",
     "title": "Black Week: hasta -50% en calefactores y novedades",
@@ -7,6 +18,7 @@
     "url": "https://nord-kapp.com?bg_ref=XSjWxanWq7",
     "until": "2026-11-29",
     "logo": "/logos/nordkapp-logo.png",
+    "pinned": false,
     "notion": "https://app.notion.com/3d14b08f0d8e81f1892cebc8b19d6dd2"
   },
   {
@@ -17,6 +29,7 @@
     "url": "https://ago-da.co/LARAHOTELS",
     "until": "2026-11-30",
     "logo": "/logos/agoda-logo.png",
+    "pinned": false,
     "notion": "https://app.notion.com/3d34b08f0d8e81a3b9aad6240e95e271"
   },
   {
@@ -27,6 +40,7 @@
     "url": "https://hitway.eu/pages/black-friday-deal-2026?ref=Laramesanza",
     "until": "2026-11-30",
     "logo": "/logos/hitway-logo.png",
+    "pinned": false,
     "notion": "https://app.notion.com/3d14b08f0d8e81a6bfc1dcb9f9be3872"
   }
 ]
