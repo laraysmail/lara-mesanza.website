@@ -2,6 +2,7 @@
 import allDiscounts from '../data/discounts.json';
 import DiscountCard from './DiscountCard.astro';
 import FilterPills from './FilterPills.astro';
+import OffersBanner from './OffersBanner.astro';
 
 interface Props {
   limit?: number;
@@ -28,6 +29,7 @@ const xDirs = ['-40px', '40px', '-40px'];
         <h2>Descuentos que uso yo misma</h2>
       </>
     )}
+    <OffersBanner />
     <FilterPills targetId="discountCols" options={[{ value: 'todo', label: 'Todo' }, { value: 'camper', label: 'Camper' }, { value: 'viaje', label: 'Viaje' }, { value: 'vida', label: 'Vida' }]} />
     <div class="discount-cols" id="discountCols">
       {columns.map((col, ci) => (

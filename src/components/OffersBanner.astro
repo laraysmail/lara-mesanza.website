@@ -1,0 +1,77 @@
+---
+// "Oferta del momento": time-limited offers from src/data/offers.json (filled from Notion by
+// scripts/notion-to-offers.mjs). Each card hides itself in the browser after its end date.
+import offers from '../data/offers.json';
+
+const fmt = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long' });
+---
+
+{offers.length > 0 && (
+  <div class="offers" id="offersBanner">
+    <div class="offers-head">
+      <span class="offers-dot"></span>
+      <span class="offers-kicker">Oferta del momento</span>
+    </div>
+    <div class="offers-list">
+      {offers.map((o) => (
+        <a class="offer" href={o.url} target="_blank" rel="noopener noreferrer" data-until={o.until}>
+          <div class="offer-logo">{o.logo ? <img src={o.logo} alt="" /> : <span>{o.name.slice(0, 1)}</span>}</div>
+          <div class="offer-text">
+            <strong>{o.name}</strong>
+            <span class="offer-title">{o.title}</span>
+            <div class="offer-meta">
+              {o.code && <span class="offer-code">{o.code}</span>}
+              <span class="offer-until">Hasta el {fmt(o.until)}</span>
+            </div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+)}
+
+<script>
+  const banner = document.getElementById('offersBanner');
+  if (banner) {
+    const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid' }).format(new Date());
+    banner.querySelectorAll('.offer').forEach((el) => {
+      if ((el as HTMLElement).dataset.until! < today) el.remove();
+    });
+    if (!banner.querySelector('.offer')) banner.remove();
+  }
+</script>
+
+<style>
+  .offers {
+    margin-top: 36px; background: var(--pop); color: var(--pine); border-radius: 22px; padding: 22px 24px;
+  }
+  .offers-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .offers-dot {
+    width: 9px; height: 9px; border-radius: 50%; background: var(--pine);
+    animation: offers-pulse 1.8s ease-in-out infinite;
+  }
+  @keyframes offers-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+  @media (prefers-reduced-motion: reduce) { .offers-dot { animation: none; } }
+  .offers-kicker { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; }
+  .offers-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+  .offer {
+    display: flex; align-items: flex-start; gap: 12px; background: var(--cream); border-radius: 14px; padding: 12px 14px;
+    color: var(--pine); transition: transform .25s cubic-bezier(.16,1,.3,1);
+  }
+  .offer:hover { transform: translateY(-3px); }
+  .offer-logo {
+    width: 40px; height: 40px; border-radius: 50%; overflow: hidden; flex-shrink: 0;
+    background: rgba(16,25,21,0.08); display: flex; align-items: center; justify-content: center;
+    font-family: var(--display); font-weight: 700;
+  }
+  .offer-logo img { width: 100%; height: 100%; object-fit: cover; }
+  .offer-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .offer-text strong { font-family: var(--display); font-weight: 700; font-size: 1rem; }
+  .offer-title { font-size: .85rem; line-height: 1.35; opacity: .85; }
+  .offer-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+  .offer-code {
+    font-family: var(--mono); font-size: .8rem; font-weight: 600; border: 1px dashed var(--pine);
+    border-radius: 8px; padding: 3px 8px;
+  }
+  .offer-until { font-family: var(--mono); font-size: 9.5px; text-transform: uppercase; letter-spacing: .05em; opacity: .7; white-space: nowrap; }
+</style>

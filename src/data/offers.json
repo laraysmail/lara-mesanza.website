@@ -1,0 +1,32 @@
+[
+  {
+    "id": "nordkapp",
+    "name": "NordKapp",
+    "title": "Black Week: hasta -50% en calefactores y novedades",
+    "code": "LARA",
+    "url": "https://nord-kapp.com?bg_ref=XSjWxanWq7",
+    "until": "2026-11-29",
+    "logo": "/logos/nordkapp-logo.png",
+    "notion": "https://app.notion.com/3d14b08f0d8e81f1892cebc8b19d6dd2"
+  },
+  {
+    "id": "agoda",
+    "name": "Agoda",
+    "title": "Mega Sale: hasta -60% en hoteles",
+    "code": "LARAHOTELS",
+    "url": "https://ago-da.co/LARAHOTELS",
+    "until": "2026-11-30",
+    "logo": "/logos/agoda-logo.png",
+    "notion": "https://app.notion.com/3d34b08f0d8e81a3b9aad6240e95e271"
+  },
+  {
+    "id": "hitway",
+    "name": "Hitway",
+    "title": "Black Friday: 30€ de descuento en tu compra",
+    "code": "HWBF30",
+    "url": "https://hitway.eu/products/bk35",
+    "until": "2026-11-30",
+    "logo": "/logos/hitway-logo.png",
+    "notion": "https://app.notion.com/3d14b08f0d8e81a6bfc1dcb9f9be3872"
+  }
+]
