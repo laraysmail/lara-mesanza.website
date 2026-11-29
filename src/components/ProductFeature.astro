@@ -9,8 +9,9 @@ interface Props {
   categories: string[];
   image?: ImageMetadata | string | null;
   href?: string;
+  discount?: string;
 }
-const { tag, name, price, url, categories, image = null, href } = Astro.props;
+const { tag, name, price, url, categories, image = null, href, discount } = Astro.props;
 const linkHref = href ?? url;
 const isExternal = linkHref.startsWith('http');
 ---
@@ -28,6 +29,7 @@ const isExternal = linkHref.startsWith('http');
   {image && typeof image === 'string' && (
     <img class="p-feature-img" src={image} alt={`Vista previa de ${name}`} loading="lazy" decoding="async" />
   )}
+  {discount && <span class="discount-band">🎟️ {discount}</span>}
   <div class="p-feature-body">
     <span class="tag">{tag}</span>
     <h3>{name}</h3>
@@ -58,5 +60,10 @@ const isExternal = linkHref.startsWith('http');
   }
   .p-feature h3 { font-family: var(--display); font-weight: 700; font-size: 2rem; margin: 20px 0 8px; }
   .p-feature .price { font-family: var(--mono); color: var(--sage); font-size: 1.05rem; }
+  .discount-band {
+    position: absolute; top: 0; left: 0; right: 0; z-index: 3; text-align: center;
+    font-family: var(--mono); font-size: 13px; font-weight: 700;
+    background: var(--pop); color: var(--pine); padding: 10px 14px;
+  }
   .p-feature .cta { display: inline-flex; margin-top: 20px; font-family: var(--display); font-weight: 600; font-size: 15px; color: var(--pop); }
 </style>

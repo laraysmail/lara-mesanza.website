@@ -98,7 +98,7 @@ const discountFor = (source: string) => {
             <h3 class="highlight-title">Del último vídeo</h3>
             <div class="highlight-row">
               {ultimoVideo.map((p: any) => (
-                <ProductFeature tag={p.etiqueta ?? `${p.source} · Del último vídeo`} name={p.name} price={p.price ?? ''} url={p.url} categories={p.categories} image={p.image} />
+                <ProductFeature tag={p.etiqueta ?? `${p.source} · Del último vídeo`} name={p.name} price={p.price ?? ''} url={p.url} categories={p.categories} image={p.image} discount={discountFor(p.source)} />
               ))}
             </div>
           </div>
@@ -109,7 +109,7 @@ const discountFor = (source: string) => {
             <h3 class="highlight-title">Nuestros top</h3>
             <div class="highlight-row">
               {topProductos.map((p: any) => (
-                <ProductFeature tag={p.etiqueta ?? `${p.source} · Top`} name={p.name} price={p.price ?? ''} url={p.url} categories={p.categories} image={p.image} />
+                <ProductFeature tag={p.etiqueta ?? `${p.source} · Top`} name={p.name} price={p.price ?? ''} url={p.url} categories={p.categories} image={p.image} discount={discountFor(p.source)} />
               ))}
             </div>
           </div>
