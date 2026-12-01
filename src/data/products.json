@@ -555,28 +555,6 @@
     "added": "2025-06-06"
   },
   {
-    "id": "calefaccion-diesel",
-    "type": "afiliado",
-    "source": "Amazon",
-    "name": "Calefacción diésel",
-    "price": "599€",
-    "espacios": [
-      "camper"
-    ],
-    "subcategorias": [
-      "Calefacción y ventilación"
-    ],
-    "categories": [
-      "camper"
-    ],
-    "url": "https://amzn.to/47wwFTr",
-    "image": "https://m.media-amazon.com/images/I/7122DeN0ofL._AC_UL320_.jpg",
-    "destacado": false,
-    "top": false,
-    "etiqueta": null,
-    "added": "2024-01-07"
-  },
-  {
     "id": "calefaccion-diesel-autoterm",
     "type": "afiliado",
     "source": "Amazon",
@@ -1965,6 +1943,28 @@
     "added": "2023-11-28"
   },
   {
+    "id": "paellera-honda-san-ignacio-ayora-32-cm-acero-esmaltado-negro",
+    "type": "afiliado",
+    "source": "Amazon",
+    "name": "Paellera honda San Ignacio Ayora 32 cm acero esmaltado negro",
+    "price": "33,99 €",
+    "espacios": [
+      "camper"
+    ],
+    "subcategorias": [
+      "Cocina"
+    ],
+    "categories": [
+      "camper"
+    ],
+    "url": "https://link.amazon/B05ivUqEU",
+    "image": "https://m.media-amazon.com/images/I/51-qUIYF5wL._AC_SL1000_.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2023-11-04"
+  },
+  {
     "id": "pantalla-portatil",
     "type": "afiliado",
     "source": "Amazon",
@@ -2522,6 +2522,28 @@
     "added": "2026-11-05"
   },
   {
+    "id": "sensor-de-apertura-adicional-para-alarmas-protect-energeeks",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Sensor de apertura adicional para alarmas Protect (Energeeks)",
+    "price": null,
+    "espacios": [
+      "camper"
+    ],
+    "subcategorias": [
+      "Seguridad"
+    ],
+    "categories": [
+      "camper"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Felectricidad-y-domotica%2Falarmas-camaras-ip-y-detectores%2Falarmas-para-casa%2Falarmas-para-pisos-y-apartamentos%2Fsensor-de-apertura-alarmas-protect-energeeks-90348618.html",
+    "image": "https://media.adeo.com/media/4622905/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
     "id": "separador-de-orina-para-wc",
     "type": "afiliado",
     "source": "Amazon",
@@ -2586,6 +2608,28 @@
     "top": false,
     "etiqueta": null,
     "added": "2023-11-04"
+  },
+  {
+    "id": "sistema-de-alarma-wifi-gsm-protect-plus-energeeks",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Sistema de alarma WiFi GSM Protect Plus (Energeeks)",
+    "price": null,
+    "espacios": [
+      "camper"
+    ],
+    "subcategorias": [
+      "Seguridad"
+    ],
+    "categories": [
+      "camper"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fsistema-de-alarma-wifi-gsm-protect-plus-energeeks-90348620.html",
+    "image": "https://media.adeo.com/media/4671376/media.png",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "sonda-de-nivel-de-agua",
@@ -2892,28 +2936,6 @@
     ],
     "url": "https://s.click.aliexpress.com/e/_DCQKguN",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scae0284f5cd54ee3bc93b7d9795016c6J.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif",
-    "destacado": false,
-    "top": false,
-    "etiqueta": null,
-    "added": "2023-04-16"
-  },
-  {
-    "id": "ventilador-portatil",
-    "type": "afiliado",
-    "source": "Amazon",
-    "name": "Ventilador portátil",
-    "price": null,
-    "espacios": [
-      "camper"
-    ],
-    "subcategorias": [
-      "Calefacción y ventilación"
-    ],
-    "categories": [
-      "camper"
-    ],
-    "url": "https://amzn.to/4435fo1",
-    "image": "https://m.media-amazon.com/images/I/51IpYhKQLGL._AC_UL320_.jpg",
     "destacado": false,
     "top": false,
     "etiqueta": null,
