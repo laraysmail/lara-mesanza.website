@@ -11,7 +11,7 @@ interface Props {
   x?: string;
   d?: string;
   href?: string;
-  discount?: string;
+  discount?: { code: string; amount: string };
   subs?: string[];
   search?: string;
 }
@@ -38,7 +38,13 @@ const isExternal = linkHref.startsWith('http');
       <img src={image} alt={name} loading="lazy" decoding="async" width="400" height="300" />
     )}
     {!image && <div class="p-small-visual-fallback"></div>}
-    {discount && <span class="discount-band" title={discount}>🎟️ {discount.replace(/^Código /, '')}</span>}
+    {discount && (
+      <span class="discount-band" data-code={discount.code} title={`Toca para copiar el código ${discount.code}`}>
+        {discount.amount && <span class="db-amt">{discount.amount}</span>}
+        <span class="db-lbl">código</span>
+        <span class="db-code">{discount.code}</span>
+      </span>
+    )}
   </div>
   <div class="p-small-body">
     <span class="tag">{source}</span>
@@ -55,10 +61,25 @@ const isExternal = linkHref.startsWith('http');
   }
   .p-small:hover { transform: translateY(-6px); }
   .discount-band {
-    position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; text-align: center;
-    font-family: var(--mono); font-size: 11px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    background: var(--pop); color: var(--pine); padding: 6px 6px;
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; cursor: copy;
+    display: flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; overflow: hidden;
+    font-family: var(--mono); font-size: 11px; font-weight: 700;
+    background: var(--pop); color: var(--pine); padding: 4px 6px; line-height: 1.2;
   }
+  .db-amt { font-size: 1.1em; font-weight: 800; }
+  .db-lbl { font-size: .78em; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; opacity: .8; }
+  .db-code {
+    background: var(--cream); color: var(--pine); border: 1.5px dashed var(--pine); border-radius: 4px;
+    padding: 1px 5px; letter-spacing: .04em; overflow: hidden; text-overflow: ellipsis; min-width: 0;
+  }
+  .p-small-visual { container-type: inline-size; }
+  @container (max-width: 190px) {
+    .discount-band { font-size: 10px; gap: 4px; padding: 3px 4px; }
+    .db-lbl { display: none; }
+    .db-code { padding: 0 3px; border-width: 1px; }
+  }
+  @container (max-width: 115px) { .discount-band { font-size: 8.5px; gap: 3px; } }
+  .discount-band.copied .db-code { background: var(--pine); color: var(--cream); border-style: solid; }
   .p-small-visual { position: relative; aspect-ratio: 4/3; background: rgba(243,239,228,0.06); overflow: hidden; }
   .p-small-visual img { width: 100%; height: 100%; object-fit: cover; }
   .p-small-visual-fallback { width: 100%; height: 100%; background: radial-gradient(circle at 75% 20%, rgba(193,96,47,0.22), transparent 55%), linear-gradient(150deg, var(--moss), var(--pine)); }
@@ -67,3 +88,18 @@ const isExternal = linkHref.startsWith('http');
   .p-small h4 { font-family: var(--display); font-weight: 600; font-size: 1.15rem; margin-top: auto; padding-top: 14px; }
   .p-small .price { font-family: var(--mono); font-size: .85rem; color: var(--sage); margin-top: 6px; }
 </style>
+
+<script>
+  // Tocar la franja copia el código (sin abrir la tienda); muestra "¡Copiado!" un momento.
+  document.addEventListener('click', (e) => {
+    const band = (e.target as HTMLElement).closest<HTMLElement>('.discount-band[data-code]');
+    if (!band) return;
+    e.preventDefault(); e.stopPropagation();
+    const code = band.dataset.code!;
+    const box = band.querySelector<HTMLElement>('.db-code');
+    navigator.clipboard?.writeText(code).catch(() => {});
+    if (!box || band.classList.contains('copied')) return;
+    band.classList.add('copied'); box.textContent = '¡Copiado!';
+    setTimeout(() => { band.classList.remove('copied'); box.textContent = code; }, 1400);
+  });
+</script>

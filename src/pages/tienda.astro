@@ -55,8 +55,8 @@ const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 const discountFor = (source: string) => {
   const d = discounts.find((x) => norm(x.name) === norm(source) && x.code);
   if (!d) return undefined;
-  const amount = d.discountType === 'percentage' ? `-${d.value}%` : d.discountType === 'fixed' ? `-${d.value} €` : '';
-  return `Código ${d.code}${amount ? ` · ${amount}` : ''}`;
+  const amount = d.discountType === 'percentage' ? `−${d.value}%` : d.discountType === 'fixed' ? `−${d.value} €` : '';
+  return { code: d.code as string, amount };
 };
 ---
 
@@ -346,7 +346,6 @@ const discountFor = (source: string) => {
   .product-grid :global(.p-small h4) { font-size: .86rem; line-height: 1.25; padding-top: 6px; }
   .product-grid :global(.p-small .tag) { font-size: 9px; }
   .product-grid :global(.p-small .price) { font-size: .75rem; margin-top: 4px; }
-  .product-grid :global(.discount-chip) { top: 6px; left: 6px; font-size: 8.5px; padding: 4px 7px; }
   @media (max-width: 900px) { .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (max-width: 600px) {
     .product-grid { gap: 8px; }
@@ -354,6 +353,5 @@ const discountFor = (source: string) => {
     .product-grid :global(.p-small h4) { font-size: .74rem; }
     .product-grid :global(.p-small .tag) { font-size: 8px; }
     .product-grid :global(.p-small .price) { font-size: .68rem; }
-    .product-grid :global(.discount-chip) { display: none; }
   }
 </style>
