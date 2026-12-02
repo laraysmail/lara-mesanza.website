@@ -53,6 +53,8 @@ const fmt = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('es-ES', { d
   .offers {
     margin-top: 36px; background: var(--pop); color: var(--pine); border-radius: 22px; padding: 22px 24px;
   }
+  /* No heading above it (e.g. /descuentos, where the title lives in the page header): no extra gap. */
+  .offers:first-child { margin-top: 0; }
   .offers-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
   .offers-dot {
     width: 9px; height: 9px; border-radius: 50%; background: var(--pine);
