@@ -37,6 +37,7 @@ const ESPACIOS = [
   { value: 'camper', label: 'Camper' },
   { value: 'piso', label: 'Piso' },
   { value: 'viaje', label: 'Viaje' },
+  { value: 'terreno', label: 'Terreno' },
 ];
 const BLOCK_SIZE = 6;
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -197,7 +198,7 @@ const discountFor = (source: string) => {
   subToggle.addEventListener('click', () => setOpen(subList.hidden));
 
   function render() {
-    // Subcategories only appear once a space (Camper / Piso / Viaje) is chosen.
+    // Subcategories only appear once a space (Camper / Piso / Viaje / Terreno) is chosen.
     if (state.esp === 'todo') { state.sub = ''; setOpen(false); }
     subPanel.hidden = state.esp === 'todo';
     subPanel.querySelector('.sub-current').textContent = state.sub || 'Todas';
@@ -296,7 +297,7 @@ const discountFor = (source: string) => {
   @media (max-width: 600px) {
     .shop-tools { padding: 16px; }
     .espacio-pills { gap: 5px; flex-wrap: nowrap; }
-    .shop-pill { font-size: 10.5px; padding: 7px 10px; flex: 1 1 auto; }
+    .shop-pill { font-size: 10.5px; padding: 7px 8px; flex: 1 1 auto; }
     .sub-chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
     .sub-chip { flex: 0 0 auto; }
   }

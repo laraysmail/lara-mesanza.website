@@ -151,6 +151,28 @@
     "added": "2023-11-04"
   },
   {
+    "id": "azulejo-ceramico-district-efecto-zellige-blanco-mate-artens",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Azulejo cerámico District efecto zellige blanco mate (Artens)",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Suelos y paredes"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fazulejo-ceramico-district-efecto-zellige-blanco-mate-7-3x15-cm-artens-89161634.html",
+    "image": "https://media.adeo.com/media/1659492/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
     "id": "azulejos",
     "type": "afiliado",
     "source": "Otro",
@@ -173,6 +195,50 @@
     "top": false,
     "etiqueta": null,
     "added": "2024-02-02"
+  },
+  {
+    "id": "balda-de-pino-50x200-cm-18-mm",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Balda de pino 50x200 cm 18 mm",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Muebles y carpintería"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Ftablero-madera-pino-de-50x200cm-y-18mm-de-espesor-14946974.html",
+    "image": "https://media.adeo.com/media/1835417/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
+    "id": "barniz-exterior-satinado-luxens-2-5-l",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Barniz exterior satinado Luxens 2,5 L",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Herramientas"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Ffp%2F19383126%2Fbarniz-exterior-luxens-satinado-2-5-l-incoloro",
+    "image": "https://media.adeo.com/media/2130285/media.png",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "barra-de-cortina",
@@ -396,6 +462,28 @@
     "top": false,
     "etiqueta": null,
     "added": "2025-06-06"
+  },
+  {
+    "id": "bombilla-led-e27-recargable-regulable-500-lm",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Bombilla LED E27 recargable regulable 500 lm",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Iluminación"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fbombilla-led-e27-estandar-500-lm-color-luz-regulable-recargable-91009593.html",
+    "image": "https://media.adeo.com/media/4018516/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "bombona-de-camping-gas",
@@ -642,6 +730,28 @@
     "top": false,
     "etiqueta": null,
     "added": "2023-11-04"
+  },
+  {
+    "id": "camara-de-vigilancia-4g-motorizada-con-panel-solar-nivian",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Cámara de vigilancia 4G motorizada con panel solar (Nivian)",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Seguridad"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fcamara-de-vigilancia-4g-motorizada-a-bateria-nivian-con-panel-solar-85881293.html",
+    "image": "https://media.adeo.com/media/3491169/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "camara-wi-fi-carga-por-usb",
@@ -1045,6 +1155,28 @@
     "added": "2023-05-01"
   },
   {
+    "id": "dispensador-nature-negro-mate",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Dispensador Nature negro mate",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Baño"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fdispensador-nature-negro-mate-89093209.html",
+    "image": "https://media.adeo.com/media/6009007/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
     "id": "emisor-de-radio-fm",
     "type": "afiliado",
     "source": "AliExpress",
@@ -1089,6 +1221,28 @@
     "top": false,
     "etiqueta": null,
     "added": "2023-11-27"
+  },
+  {
+    "id": "espejo-sin-moldura-alan-60x60-cm",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Espejo sin moldura Alan 60x60 cm",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Baño"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fespejo-de-bano-sin-moldura-cuadrado-colorban-espejos-a-medida-60x60-cm-19823020.html",
+    "image": "https://media.adeo.com/media/1956143/media.png",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "estabilizador-de-tension",
@@ -1203,6 +1357,28 @@
     "added": "2023-11-28"
   },
   {
+    "id": "friso-de-abeto-95x10-cepillado",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Friso de abeto 95x10 cepillado",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Suelos y paredes"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Ffriso-abeto-95x10-madera-natural-cepillado-120x9-5-cm-1-14-m2-caja-83284661.html",
+    "image": "https://media.adeo.com/media/4874692/media.png",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
     "id": "gafas-de-snorkel-tubo",
     "type": "afiliado",
     "source": "Decathlon",
@@ -1291,6 +1467,28 @@
     "top": false,
     "etiqueta": null,
     "added": "2023-11-04"
+  },
+  {
+    "id": "grifo-vintage-blanco",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Grifo vintage blanco",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Baño"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fgrifo-vintage-color-blanco-mate-91877951.html",
+    "image": "https://media.adeo.com/media/4561808/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "hornillo-doble",
@@ -1537,6 +1735,28 @@
     "added": "2026-10-28"
   },
   {
+    "id": "lampara-de-techo-baheza-inspire-natural",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Lámpara de techo Baheza Inspire natural",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Iluminación"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Flampara-de-techo-baheza-inspire-natural-1-luz-86650193.html",
+    "image": "https://media.adeo.com/media/3546083/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
     "id": "lavabo",
     "type": "afiliado",
     "source": "Temu",
@@ -1604,6 +1824,28 @@
     "added": "2026-10-28"
   },
   {
+    "id": "liston-de-abeto-sin-cepillar-32x63-mm-2-4-m",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Listón de abeto sin cepillar 32x63 mm 2,4 m",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Muebles y carpintería"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fliston-de-abeto-sin-cepillar-32x63mm-x-2-4m-ancho-x-espesor-x-largo-82200696.html",
+    "image": "https://media.adeo.com/media/5731216/media.png",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
     "id": "llave-usb",
     "type": "afiliado",
     "source": "Amazon",
@@ -1669,6 +1911,28 @@
     "top": false,
     "etiqueta": null,
     "added": "2024-02-02"
+  },
+  {
+    "id": "maceta-colgante-con-reserva-de-agua-maraba-28x16-cm",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Maceta colgante con reserva de agua Maraba 28x16 cm",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Decoración y textil"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fmaceta-redonda-de-pvc-deconadam-28-x-18-cm-marron-92725999.html",
+    "image": "https://media.adeo.com/media/4371262/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "mantas-de-emergencia",
@@ -1759,6 +2023,28 @@
     "top": false,
     "etiqueta": null,
     "added": "2026-10-28"
+  },
+  {
+    "id": "minialarma-de-apertura-con-mando-y-sirena-120-db",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Minialarma de apertura con mando y sirena 120 dB",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Seguridad"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Felectricidad-y-domotica%2Falarmas-camaras-ip-y-detectores%2Fmini-alarmas%2Fminialarma-para-puertas-con-control-remoto-82067486.html",
+    "image": "https://media.adeo.com/media/1868509/media.png",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "mochila-portabebes-boba-x-kangura",
@@ -1943,6 +2229,28 @@
     "added": "2023-11-28"
   },
   {
+    "id": "pack-de-4-minialarmas-de-apertura-con-sirena-120-db",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Pack de 4 minialarmas de apertura con sirena 120 dB",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Seguridad"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fpack-de-4-minialarmas-de-apertura-a-pilas-para-puertas-y-ventanas-con-sirena-120-db-82067490.html",
+    "image": "https://media.adeo.com/media/1868859/media.png",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
     "id": "paellera-honda-san-ignacio-ayora-32-cm-acero-esmaltado-negro",
     "type": "afiliado",
     "source": "Amazon",
@@ -1963,6 +2271,28 @@
     "top": false,
     "etiqueta": null,
     "added": "2023-11-04"
+  },
+  {
+    "id": "panel-de-policarbonato-4-mm-2x1-05-m",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Panel de policarbonato 4 mm 2x1,05 m",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Ventanas y claraboyas"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Fpanel-de-policarbonato-4-mm-de-2x1-05-m-10603054.html",
+    "image": "https://media.adeo.com/media/1832586/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "pantalla-portatil",
@@ -2721,6 +3051,72 @@
     "added": "2023-04-16"
   },
   {
+    "id": "tablero-macizo-de-pino-60x200-cm-18-mm",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Tablero macizo de pino 60x200 cm 18 mm",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Muebles y carpintería"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Ftablero-macizo-madera-pino-de-60x200cm-y-18mm-de-espesor-15531173.html",
+    "image": "https://media.adeo.com/media/1835417/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
+    "id": "tablero-rustico-de-abeto-con-corteza-200-cm",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Tablero rústico de abeto con corteza 200 cm",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Muebles y carpintería"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Ftablero-rustico-de-abeto-con-corteza-20-25x200x1-7cm-36530144.html",
+    "image": "https://media.adeo.com/media/1071727/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
+    "id": "tapa-wc-nerea-oval-blanca",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Tapa WC Nerea oval blanca",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Baño"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Ftapa-wc-nerea-oval-blanco-90321203.html",
+    "image": "https://media.adeo.com/media/4447729/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
+  },
+  {
     "id": "taza-de-cobre",
     "type": "afiliado",
     "source": "Temu",
@@ -2918,6 +3314,28 @@
     "top": false,
     "etiqueta": null,
     "added": "2023-11-04"
+  },
+  {
+    "id": "tubo-de-evacuacion-pvc-1-m-x-110-mm",
+    "type": "afiliado",
+    "source": "Leroy Merlin",
+    "name": "Tubo de evacuación PVC 1 m x 110 mm",
+    "price": null,
+    "espacios": [
+      "terreno"
+    ],
+    "subcategorias": [
+      "Fontanería y agua"
+    ],
+    "categories": [
+      "terreno"
+    ],
+    "url": "https://www.awin1.com/cread.php?awinmid=20598&awinaffid=1281811&ued=https%3A%2F%2Fwww.leroymerlin.es%2Fproductos%2Ftubo-de-evacuacion-de-agua-en-pvc-de-1m-x-110mm-87003287.html",
+    "image": "https://media.adeo.com/media/3793768/media.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-11-28"
   },
   {
     "id": "ventilador-12v",

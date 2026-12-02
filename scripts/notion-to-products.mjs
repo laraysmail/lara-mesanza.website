@@ -21,7 +21,7 @@ const STORE_NAMES = {
   ikea: 'IKEA', 'bricot depot': 'Brico Dépôt', electrodepot: 'Electro Depot', nazza: 'Nazza',
   Aliexpress: 'AliExpress', ebay: 'eBay', Nordkapp: 'NordKapp',
 };
-const ESPACIO = { 'Furgoneta Camper': 'camper', Piso: 'piso', Viaje: 'viaje' };
+const ESPACIO = { 'Furgoneta Camper': 'camper', Piso: 'piso', Viaje: 'viaje', Terreno: 'terreno' };
 
 // Optional: --broken <file.json> = output of scripts/check-products.mjs; its broken links are left out too.
 const args = process.argv.slice(2);
