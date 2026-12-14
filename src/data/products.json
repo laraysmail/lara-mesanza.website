@@ -904,7 +904,7 @@
     ],
     "url": "https://link.amazon/B0dVlXtCQ",
     "image": "https://www.deryan.com/cdn/shop/files/Easygreen-2.jpg?v=1777625160&width=2048",
-    "destacado": false,
+    "destacado": true,
     "top": true,
     "etiqueta": null,
     "added": "2026-11-13"
@@ -927,7 +927,7 @@
     "url": "https://link.amazon/B02t8gaMK",
     "image": "https://m.media-amazon.com/images/I/61+2Wr079NL._AC_SL1500_.jpg",
     "destacado": false,
-    "top": false,
+    "top": true,
     "etiqueta": null,
     "added": "2026-10-28"
   },
@@ -2603,8 +2603,8 @@
     ],
     "url": "https://inchesllc.pxf.io/KBNeVy",
     "image": "https://eu-main.iniushop.com/cdn/shop/files/p50_-Photoroom.png?v=1790155085",
-    "destacado": true,
-    "top": false,
+    "destacado": false,
+    "top": true,
     "etiqueta": null,
     "added": "2026-10-28"
   },
