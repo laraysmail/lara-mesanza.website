@@ -333,7 +333,7 @@
     "type": "afiliado",
     "source": "Hitway",
     "name": "Bicicleta eléctrica plegable Hitway BK35 (Hitway)",
-    "price": null,
+    "price": "499,99 €",
     "espacios": [
       "viaje"
     ],
@@ -1129,7 +1129,7 @@
     "destacado": false,
     "top": false,
     "etiqueta": null,
-    "added": "2023-05-01"
+    "added": "2023-05-21"
   },
   {
     "id": "crucetas-nivelantes-para-baldosas",
@@ -2585,6 +2585,30 @@
     "top": false,
     "etiqueta": null,
     "added": "2026-10-28"
+  },
+  {
+    "id": "power-bank-iniu-outdoor-rugged-10000",
+    "type": "afiliado",
+    "source": "INIU",
+    "name": "Power bank INIU Outdoor Rugged 10000",
+    "price": "54,99 €",
+    "espacios": [
+      "viaje"
+    ],
+    "subcategorias": [
+      "Tecnología y ocio",
+      "Aire libre y camping",
+      "Bebé"
+    ],
+    "categories": [
+      "viaje"
+    ],
+    "url": "https://inchesllc.pxf.io/JkxnLR",
+    "image": "https://gizmodo.com/app/uploads/2026/11/INIU-RG10000Black--1280x853.jpg",
+    "destacado": false,
+    "top": false,
+    "etiqueta": null,
+    "added": "2026-12-17"
   },
   {
     "id": "power-bank-iniu-p50",
