@@ -287,9 +287,9 @@
   {
     "id": "bateria-de-litio-eco-worthy",
     "type": "afiliado",
-    "source": "Amazon",
+    "source": "Eco-Worthy",
     "name": "Batería de litio Eco-Worthy",
-    "price": "199,99€",
+    "price": "219,99€",
     "espacios": [
       "camper"
     ],
@@ -299,7 +299,7 @@
     "categories": [
       "camper"
     ],
-    "url": "https://amzn.to/3sSR4UA",
+    "url": "https://es.eco-worthy.com/products/bateria-litio-lifepo4-12v-100ah-con-bluetooth?sca_ref=9603457.GCP3lgzgT4",
     "image": "https://m.media-amazon.com/images/I/61dp9Jd1DoL._AC_SX679_.jpg",
     "destacado": false,
     "top": false,
